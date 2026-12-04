@@ -1,5 +1,6 @@
 package org.firstinspires.ftc.teamcode.missions;
 
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
@@ -20,6 +21,7 @@ import com.qualcomm.robotcore.hardware.DcMotor;
  */
 
 @TeleOp(name = "M06 Drive It Yourself", group = "Missions")
+@Disabled
 public class M06_DriveItYourself extends LinearOpMode {
 
     @Override
